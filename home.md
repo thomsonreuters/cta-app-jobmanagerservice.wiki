@@ -1,44 +1,11 @@
-# Job Manager DataService for Compass Test Automation
-[Readme](README.md) | [Rest API](RESTAPI.md) | [DataContract](DATACONTRACT.md) | [Document](document) |[Configuration](/lib/apps/main/config.js#L94)| [Sequence Diagrams](https://www.lucidchart.com/documents/edit/d15cef2b-8b80-4ce0-8e2c-1f3deee1759c/0)
+#Welcome to the Job Manager DataService Wiki! 
+[Readme](README.md) | [Rest API](restapi) | [DataContract](datacontract) | [Document](document) |[Configuration](/lib/apps/main/config.js#L94)| [Sequence Diagrams](sequencediagram)
 
 
-## Job Manager Application Program Interface
-
-### Rest API
-* [Cancel an execution](#cancel-an-execution)
-* [Trigger execution timeout](#trigger-execution-timeout)
-
-#### Cancel an execution
-**Request**
-```ruby
-POST /jobmanager/execution/:id/actions
-{
-  "action": "cancel",
-  "instances": [{
-    "hostname": "mymachine",
-    "state": "pending"
-  }]
-}
-```
-
-**Response**
-```ruby
-200
-```
-
-#### Trigger execution timeout
-**Request**
-```ruby
-POST /jobmanager/execution/:id/actions
-{
-  "action": "timeout",
-  "instances": [{
-    "hostname": "mymachine",
-    "state": "pending"
-  }]
-}
-```
-**Response**
-```ruby
-200
-```
+Our open source community's Wiki focuses on answering your questions about learning to code and getting a coding job. We also cover in detail our:
+* [Rest API](RESTAPI.md)
+* [DataContract](DATACONTRACT.md)
+* [DataModel](DATAMODEL.md)
+* [Document](DOCUMENTATION.md)
+* [Sequence Diagrams](https://www.lucidchart.com/documents/edit/9980627b-2d6c-4a15-b610-235575b8801e)
+* [Configuration](CONFIGURATION.md)
