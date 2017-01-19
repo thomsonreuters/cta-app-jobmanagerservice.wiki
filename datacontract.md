@@ -1,5 +1,5 @@
 # Job Manager DataService for Compass Test Automation
-[Readme](README.md) | [Rest API](rest api) | [DataContract](datacontract) | [Document](document) |[Configuration](configuration)| [Sequence Diagrams](sequence diagram)
+[Readme](https://git.sami.int.thomsonreuters.com/compass/cta-app-jobmanagerdataservice) | [Rest API](rest api) | [DataContract](datacontract) | [Document](document) |[Configuration](configuration)| [Sequence Diagrams](sequence diagram)
 
 
 ## Job Manager Data Contracts
