@@ -1,3 +1,4 @@
+```javascript
 'use strict';
 const config = {
   name: 'cta-app-jobmanager',
@@ -317,3 +318,4 @@ const config = {
 };
 
 module.exports = config;
+```
