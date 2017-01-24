@@ -19,5 +19,5 @@ A [Sequence Diagrams](sequence diagram) is an interaction diagram that shows how
 
 
 ------
-
+Back to [Job Manager's GitLab](https://git.sami.int.thomsonreuters.com/compass/cta-app-jobmanagerdataservice/blob/master/README.md)
 This code is running live at [CTA-OSS.com](https://www.). We also have [CTA Central Document](https://git.sami.int.thomsonreuters.com/compass/cta) 
