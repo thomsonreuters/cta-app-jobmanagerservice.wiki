@@ -1,9 +1,9 @@
 # Welcome to the Job Manager DataService Wiki! 
 
  Our open source community's Wiki focuses on answering your questions about learning to code and make you more understand in CTA-OSS. We also cover in detail our:
-------
+
 ### REST API 
- The [Rest API](rest api) is composed of multiple REST service to perform actions on CTA
+ The [Rest API](rest api) is composed of multiple REST service to perform actions on CTA.
 
 ### Data Contract
 A [DataContract](datacontract) is a formal agreement between a bricks.
