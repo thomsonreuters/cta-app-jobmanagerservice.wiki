@@ -1,21 +1,20 @@
 # Welcome to the Job Manager DataService Wiki! 
 
-
-Our open source community's Wiki focuses on answering your questions about learning to code and getting a coding job. We also cover in detail our:
+ Our open source community's Wiki focuses on answering your questions about learning to code and make you more understand in CTA-OSS. We also cover in detail our:
 ------
-## REST API 
+### REST API 
  The [Rest API](rest api) is composed of multiple REST service to perform actions on CTA
 
-## Data Contract
+### Data Contract
 A [DataContract](datacontract) is a formal agreement between a bricks.
 
-## Configuration
+### Configuration
 A [Configuration](configuration)is the agreement of functional units according to their nature.
 
-## Document
+### Document
 The [Document](document) associated with a software project and the system being.
 
-## Sequence Diagram
+### Sequence Diagram
 A [Sequence Diagrams](sequence diagram) is an interaction diagram that shows how objects operate with one another and in what order.
 
 
